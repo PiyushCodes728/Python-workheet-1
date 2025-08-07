@@ -84,3 +84,23 @@ R=float(input("Enter rate of interest:"))
 T=float(input("Enter time in years:"))
 CI=P*(1+R/100)**T
 print("Compound Interest is:", CI)
+
+#Q14.
+n=int(input("Enter a number:"))
+if n<2:
+    print("It is not a prime number")
+else:
+    for i in range(2, int(n**0.5)+1):
+        if n%1==0:
+            print(n, "is not a prime number")
+            break
+        else:
+            print(n, "is a prime number")
+
+#Q15.
+N = int(input("Enter a positive integer N: "))
+sum_of_squares = 0
+for i in range(1, N + 1):
+    sum_of_squares += i ** 2
+print("The sum of squares from 1 to", N, "is:", sum_of_squares)
+
